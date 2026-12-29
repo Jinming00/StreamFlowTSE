@@ -225,9 +225,12 @@
   });
   stopCards = function () { cards.forEach(function (c) { c.pause(); }); };
 
+  $('pick-table').addEventListener('change', function (e) { // results table: show the streaming rows of one chunk size
+    Array.prototype.forEach.call(document.querySelectorAll('#results tbody[data-chunk]'), function (b) { b.hidden = b.dataset.chunk !== e.target.value; }); });
+
   var wait = 0;
   addEventListener('resize', function () { clearTimeout(wait); wait = setTimeout(function () { draw(); cards.forEach(function (c) { c.sync(); }); }, 60); });
-  ['sample', 'chunk', 'listen', 'speed'].forEach(function (n) { // browsers restore form state on reload: go back to the defaults
+  ['sample', 'chunk', 'listen', 'speed', 'table'].forEach(function (n) { // browsers restore form state on reload: go back to the defaults
     var d = document.querySelector('input[name=' + n + '][checked]'); if (d) d.checked = true; });
   st.t = model().dur * .59; setWords(); labels(); draw(); // still picture in mid-stream; browsers allow sound only after a click
   window.__live = { st: st, model: model, state: state, draw: draw, halt: halt };

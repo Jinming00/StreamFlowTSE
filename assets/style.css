@@ -20,6 +20,7 @@ p{margin:0}
 .authors{margin-top:14px}
 .aff{color:var(--mute);font-size:.88rem;text-wrap:balance}
 sup{font-size:.68em;line-height:0}
+.links{margin-top:14px}.links a{text-decoration:none;color:var(--sel-ink)}
 .live{margin-top:clamp(18px,2vw,24px);border-top:1px solid var(--stage-line);padding-top:20px}
 .controls{display:flex;flex-wrap:wrap;gap:14px var(--gap);align-items:flex-end}
 fieldset.seg{border:0;margin:0;padding:0;display:flex;min-width:0}
@@ -100,12 +101,15 @@ h3{font-size:1.1rem;font-weight:700;margin-top:32px}
 
 .scroll{overflow-x:auto;margin-top:14px}
 table{border-collapse:collapse;width:100%;min-width:720px;font-variant-numeric:tabular-nums}
-th,td{padding:8px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
 th{font-size:.88rem;font-weight:600;color:var(--mute);border-bottom-color:var(--ink)}
 th:first-child,td:first-child{text-align:left;padding-left:0}
 table:first-of-type th:nth-child(2),table:first-of-type td:nth-child(2){text-align:left}
+thead th{vertical-align:bottom;line-height:1.35}
 tbody th{font-weight:600;padding-top:16px;border-bottom-color:var(--line)}
-tr.ours td{background:var(--tint);font-weight:700}tr.ours td:first-child{color:var(--blue);padding-left:0;box-shadow:-10px 0 0 var(--tint)}
+td small{color:var(--mute);font-size:.86rem;margin-left:4px}td b{font-weight:700}
+#pick-table{margin-top:18px}
+tr.ours td{background:var(--tint)}tr.ours td:first-child{color:var(--blue);font-weight:700;padding-left:0;box-shadow:-10px 0 0 var(--tint)}
 figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto}
 figcaption{color:var(--mute);margin-top:12px;max-width:88ch}
 footer{margin-top:clamp(44px,6vw,72px);border-top:1px solid var(--line);padding-block:22px 40px;color:var(--mute);font-size:.88rem}
